@@ -1,0 +1,53 @@
+body {
+  margin: 0;
+  padding: 0;
+  text-transform: capitalize;
+  background-color: chartreuse;
+}
+.container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 30vh;
+}
+.container2 {
+  display: flex;
+  align-items: center;
+  justify-content: right;
+  margin-right: 300px;
+}
+.container3 {
+  display: flex;
+  justify-content: right;
+  margin-right: 150px;
+}
+.card {
+  display: flex;
+  margin: 20px;
+}
+button {
+  width: 50px;
+  height: 50px;
+  font-size: 2rem;
+  margin-left: 30px;
+  margin-top: 20px;
+  cursor: pointer;
+  background-color: darkgray;
+  border-radius: 5px;
+}
+span {
+  font-size: 3rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 50px;
+  height: 50px;
+  margin-left: 20px;
+  margin-top: 20px;
+}
+.btn {
+  width: 200px;
+  border-radius: 10px;
+  padding: 10px;
+  background-color: dodgerblue;
+}
